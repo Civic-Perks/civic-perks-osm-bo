@@ -1,0 +1,73 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "BO",
+  "name": "Bolivia"
+ },
+ "at": "2026-12-05T08:29:50Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 60302,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 11080,
+   "bytes": 899728
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 11495,
+   "bytes": 899787
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 11096,
+   "bytes": 899799
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 11252,
+   "bytes": 899741
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 11317,
+   "bytes": 899748
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 4062,
+   "bytes": 333134
+  }
+ ],
+ "bytes": 4831937,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 25705,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 12703,
+    "bytes": 899783
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 12492,
+    "bytes": 899779
+   },
+   {
+    "file": "cities/part-0003.json",
+    "count": 510,
+    "bytes": 38178
+   }
+  ],
+  "bytes": 1837740,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-bo",
+ "repositoryOf": 1,
+ "repositoryIndex": 1
+}
