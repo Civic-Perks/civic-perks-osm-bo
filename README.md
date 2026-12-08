@@ -79,7 +79,65 @@ The cities and towns this repository names — **50 cities**, **70 towns** and 2
 | Camargo | town | -20.6413 | -65.2088 |
 | Capinota | town | -17.7146 | -66.2628 |
 | Capinota | town | -17.7116 | -66.2638 |
-
-The other 60 towns are in the same files, in name order within their part.
+| Caracollo | town | -17.6491 | -67.2085 |
+| Chimoré | town | -16.9939 | -65.1505 |
+| Colomi | town | -17.3383 | -65.8683 |
+| Colonia Casas Grandes | town | -19.7095 | -62.8963 |
+| Colonia El Dorado | town | -18.3879 | -63.0045 |
+| Colonia Manitoba | town | -17.3593 | -61.9283 |
+| Colonia Menonita Bajo Pina | town | -19.0809 | -62.4228 |
+| Colonia Menonita Canadiense 2 | town | -17.8879 | -62.5768 |
+| Colonia Menonita El Tinto | town | -17.8201 | -61.5442 |
+| Colonia Nuevo Valle | town | -17.8231 | -62.3367 |
+| Colonia Rivas Palacios | town | -18.1661 | -62.9978 |
+| Colonia Swift Current | town | -18.0689 | -63.0467 |
+| Colquiri | town | -17.3919 | -67.1249 |
+| Comarapa | town | -17.9136 | -64.5296 |
+| Concepción | town | -16.1349 | -62.0239 |
+| Copacabana | town | -16.1657 | -69.0854 |
+| Cuatro Cañadas | town | -17.2663 | -62.5571 |
+| Desaguadero | town | -16.5648 | -69.0401 |
+| Durango | town | -19.8307 | -62.8354 |
+| El Carmen Rivero Tórrez | town | -18.8274 | -58.6243 |
+| El Paso | town | -17.3381 | -66.2656 |
+| El Torno | town | -17.9918 | -63.3826 |
+| Entre Ríos | town | -17.1970 | -64.5354 |
+| Fernández Alonso | town | -17.0129 | -63.2286 |
+| Fernández Alonso | town | -17.0098 | -63.2323 |
+| General Saavedra | town | -17.2251 | -63.2144 |
+| Ivirgarzama | town | -17.0338 | -64.8575 |
+| Lahuachaca | town | -17.3765 | -67.6746 |
+| Lahuachaca | town | -17.3750 | -67.6779 |
+| Magdalena | town | -13.2637 | -64.0545 |
+| Magdalena | town | -13.2581 | -64.0588 |
+| Mairana | town | -18.1193 | -63.9564 |
+| Mayaya | town | -15.4114 | -67.6104 |
+| Monteagudo | town | -19.8028 | -63.9551 |
+| Moxuma | town | -17.9061 | -67.0299 |
+| Okinawa | town | -17.2187 | -62.8946 |
+| Palos Blancos | town | -15.5865 | -67.2502 |
+| Pandoja | town | -17.3643 | -66.2685 |
+| Pisiga Bolívar | town | -19.2735 | -68.6164 |
+| Plácido de Castro | town | -10.3239 | -67.1824 |
+| Porco | town | -19.7993 | -65.9878 |
+| Rurrenabaque | town | -14.4437 | -67.5313 |
+| Samaipata | town | -18.1797 | -63.8759 |
+| San Ignacio de Moxos | town | -14.9962 | -65.6411 |
+| San Javier | town | -16.2739 | -62.5044 |
+| San José de Chiquitos | town | -17.8454 | -60.7422 |
+| San Juan | town | -17.2925 | -63.8495 |
+| San Juan de Yapacaní | town | -17.2916 | -63.8471 |
+| San Matías | town | -16.3598 | -58.4002 |
+| San Ramón | town | -16.6152 | -62.5002 |
+| Santa Fe de Yapacani | town | -17.3993 | -63.8272 |
+| Santa Rosa del Sara | town | -17.1097 | -63.5990 |
+| Santos Reyes | town | -14.2952 | -67.3358 |
+| Shinahota | town | -16.9962 | -65.2455 |
+| Siglo XX | town | -18.4214 | -66.5895 |
+| Tarata | town | -17.6114 | -66.0234 |
+| Uncía | town | -18.4665 | -66.5682 |
+| Vallegrande | town | -18.4894 | -64.1081 |
+| Vilajipiña | town | -19.2245 | -66.3487 |
+| Villa Vaca Guzmán | town | -19.8942 | -63.7499 |
 
 Every settlement this country has — down to the hamlets and the neighbourhoods — is in `cities/`, one row per place, the same `[id, lat, lon, name, kind]` shape as `places/`.
